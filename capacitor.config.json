@@ -1,0 +1,6 @@
+{
+  "appId": "com.adam.mdfcut",
+  "appName": "ADAM MDF CUT",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
